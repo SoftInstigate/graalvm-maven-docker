@@ -27,7 +27,7 @@ Building Java applications—especially GraalVM native images—requires a speci
 
 ## Current versions
 
-- GraalVM: 25.1.3-graalce
+- GraalVM: 25.4.4.1.1 (SDKMAN identifier `25.4.4.1+1-graalce`)
 - Maven: 3.9.16
 
 ## Supported platforms and tags
@@ -38,7 +38,7 @@ Building Java applications—especially GraalVM native images—requires a speci
     - GitHub Container Registry: `ghcr.io/softinstigate/graalvm-maven`
 - Useful tags:
     - `latest` (tracks the most recent release)
-    - `25.1.3-graalce` (current)
+    - `25.4.4.1.1-graalce` (current)
     - `25-graalce` (major version alias)
     - Historical examples: `24.0.2-graalce`, `22.0.2-graalce`, `21.0.2-graalce`
 
@@ -51,10 +51,10 @@ Browse tags on:
 
 ```bash
 # Docker Hub
-docker pull softinstigate/graalvm-maven:25.1.3-graalce
+docker pull softinstigate/graalvm-maven:25.4.4.1.1-graalce
 
 # Or GHCR
-docker pull ghcr.io/softinstigate/graalvm-maven:25.1.3-graalce
+docker pull ghcr.io/softinstigate/graalvm-maven:25.4.4.1.1-graalce
 ```
 
 ## How it works
@@ -121,7 +121,7 @@ docker run -it --rm softinstigate/graalvm-maven --version
 - Maintainer flow to release a new base version:
     1) Update `ARG JAVA_VERSION` and `ARG MAVEN_VERSION` in `Dockerfile`
     2) Update the versions in this README
-    3) Commit and push, then create and push a git tag (e.g. `25.1.3-graalce`)
+    3) Commit and push, then create and push a git tag (e.g. `25.4.4.1.1-graalce`)
 
 ## Documentation
 

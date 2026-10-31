@@ -2,7 +2,7 @@ FROM debian:stable-slim
 
 LABEL maintainer="SoftInstigate <info@softinstigate.com>"
 
-ARG JAVA_VERSION="25.1.3-graalce"
+ARG JAVA_VERSION="25.4.4.1+1-graalce"
 ARG MAVEN_VERSION="3.9.16"
 
 ENV SDKMAN_DIR=/root/.sdkman
